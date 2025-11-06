@@ -915,3 +915,6 @@ config/database.yml
 *.zip
 
 # ===== END =====
+!package-lock.json
+!public/
+!public/**
